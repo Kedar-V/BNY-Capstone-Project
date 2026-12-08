@@ -1,0 +1,89 @@
+--extra: 64 filings added (113 listed; the rest are already in the sample, not downloaded, or over 4,500,000 characters)
+sample: 467 filings (1030 with earlier merger records in the random pool)
+form
+8-K          182
+425          100
+S-4/A         49
+DEFM14A       44
+S-4           34
+PREM14A       34
+SC 13E3/A     15
+SC 13E3        9
+prompt version 37624ab85a7b
+400 already done, 67 to run
+[401/467] 0000775215-26-000003 425: ok 1
+[402/467] 0001104659-26-018828 425: ok 1
+[403/467] 0000947871-26-000037 8-K: ok 1
+[404/467] 0001104659-26-008967 8-K: ok 3
+[405/467] 0001552781-26-000078 DEFM14A: ok 1
+[406/467] 0001140361-26-012893 8-K: ok 1
+[407/467] 0001104659-26-045246 425: ok 1
+[408/467] 0001140361-26-014528 8-K: ok 1
+[409/467] 0001104659-26-049628 8-K: ok 3
+[410/467] 0001104659-26-067499 S-4: ok 1
+[411/467] 0001193125-26-198469 S-4/A: ok 1
+[412/467] 0000842517-26-000158 8-K: ok 1
+[413/467] 0001104659-26-077342 8-K: ok 3
+[414/467] 0001437749-26-021967 S-4: ok 1
+[415/467] 0001104659-26-080770 S-4: ok 1
+[416/467] 0001753926-26-001215 8-K: ok 1
+[417/467] 0001104659-26-089274 S-4: ok 1
+[418/467] 0001493152-26-036754 8-K: ok 1
+[419/467] 0001193125-26-353285 8-K: ok 1
+[420/467] 0001538263-26-000107 8-K: ok 1
+[421/467] 0000714562-26-000056 8-K: ok 1
+[422/467] 0001692951-26-000168 8-K: ok 1
+[423/467] 0001193125-26-381059 425: ok 2
+[424/467] 0001193125-26-388348 S-4: ok 1
+[425/467] 0000950103-26-000524 425: ok 1
+[426/467] 0001104659-26-008969 425: ok 1
+[427/467] 0001104659-26-018829 425: ok 1
+[428/467] 0001104659-26-018826 8-K: ok 1
+[429/467] 0001140361-26-012785 DEFM14A: ok 1
+[430/467] 0001104659-26-046151 S-4/A: ok 1
+[431/467] 0001104659-26-047723 DEFM14A: ok 1
+[432/467] 0001193125-26-145587 S-4/A: ok 4
+[433/467] 0001193125-26-206739 S-4/A: ok 1
+[434/467] 0001104659-26-063866 425: ok 1
+[435/467] 0001193125-26-229758 S-4/A: ok 1
+[436/467] 0001193125-26-183116 S-4/A: ok 5
+Status: 400
+Response: {"detail":"Error in Node **OpenAI Agent** (`llm-0`): Your input exceeds the context window of this model. Please adjust your input and try again."}
+[437/467] 0001193125-26-240707 DEFM14A: ok 1
+[438/467] 0001104659-26-067250 8-K: ok 1
+[439/467] 0001193125-26-248718 S-4/A: error {"detail":"Error in Node **OpenAI Agent** (`llm-0`): Your input exceeds the context window of this model. Please adjust your input and try again."}
+[440/467] 0001104659-26-067735 S-4/A: ok 3
+[441/467] 0001193125-26-252098 425: ok 1
+[442/467] 0001104659-26-071375 S-4/A: ok 1
+[443/467] 0001104659-26-079101 8-K: ok 1
+[444/467] 0001104659-26-077346 425: ok 3
+[445/467] 0001104659-26-082469 8-K: ok 1
+[446/467] 0001104659-26-082471 425: ok 1
+[447/467] 0001437749-26-023438 S-4/A: ok 1
+[448/467] 0002115119-26-000010 8-K: ok 1
+[449/467] 0001104659-26-084612 S-4/A: ok 1
+[450/467] 0001104659-26-086639 S-4: ok 1
+[451/467] 0001104659-26-090083 425: ok 1
+[452/467] 0001104659-26-090089 425: ok 1
+[453/467] 0001104659-26-090082 8-K: ok 1
+[454/467] 0000775215-26-000076 8-K: ok 1
+[455/467] 0000775215-26-000077 425: ok 1
+[456/467] 0001104659-26-096195 S-4/A: ok 1
+[457/467] 0001104659-26-097356 S-4: ok 3
+[458/467] 0001538263-26-000108 425: ok 1
+[459/467] 0001104659-26-099272 8-K: ok 1
+[460/467] 0001437749-26-028838 8-K: ok 1
+[461/467] 0001104659-26-103890 S-4: ok 2
+Status: 400
+Response: {"detail":"Error in Node **OpenAI Agent** (`llm-0`): Your input exceeds the context window of this model. Please adjust your input and try again."}
+[462/467] 0001193125-26-377638 8-K: ok 1
+Status: 400
+Response: {"detail":"Error in Node **OpenAI Agent** (`llm-0`): Your input exceeds the context window of this model. Please adjust your input and try again."}
+[463/467] 0001213900-26-010279 DEFM14A: error {"detail":"Error in Node **OpenAI Agent** (`llm-0`): Your input exceeds the context window of this model. Please adjust your input and try again."}
+Status: 400
+Response: {"detail":"Error in Node **OpenAI Agent** (`llm-0`): Your input exceeds the context window of this model. Please adjust your input and try again."}
+[464/467] 0001104659-26-108257 S-4/A: ok 1
+[465/467] 0001193125-26-398104 425: ok 1
+[466/467] 0001193125-26-398027 SC 13E3: error {"detail":"Error in Node **OpenAI Agent** (`llm-0`): Your input exceeds the context window of this model. Please adjust your input and try again."}
+[467/467] 0001104659-26-010038 S-4/A: error {"detail":"Error in Node **OpenAI Agent** (`llm-0`): Your input exceeds the context window of this model. Please adjust your input and try again."}
+done: {'ok': 463, 'error': 4}; 756 records in /Users/aeshagandhi/Workspace/BNY-Capstone-Project/notebooks/evaluation/data/merger_2026-01-01_2026-09-30/mergers_sample.csv
