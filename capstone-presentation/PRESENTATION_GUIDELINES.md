@@ -49,7 +49,7 @@ How to build and edit slides for the Corporate Action Intelligence project. Thes
   - no distorting chart types (no 3D, no pies for comparisons)
   - built in matplotlib or seaborn
 - Mark conceptual diagrams **"Illustrative, not measured."**
-- Keep chart code reproducible (`make_figures.py`, `make_document_figures.py`) and in sync with the numbers on the slides.
+- Keep chart code reproducible (`scripts/make_figures.py`, `scripts/make_document_figures.py`) and in sync with the numbers on the slides.
 
 ## 5. Accuracy rules (non-negotiable)
 

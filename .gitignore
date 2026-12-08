@@ -11,7 +11,23 @@ __pycache__/
 # Local data (corpus, samples, preprocess artifacts) — rebuild via scripts/dataloader
 /data/
 
+# Trained model weights (~17 GB) — rebuild via scripts/train_tender_gliner.py
+/models/
+
 outputs/preprocess_inspect/
+outputs/mlruns/
+outputs/mlartifacts/
+outputs/mlflow.db
+mlruns/
+mlflow.db
+
+# Downloaded evaluation filings (~1.5 GB) — rebuild via notebooks/evaluation/load_action_filings
+# Ignore the folder's contents, not the folder itself, so mergers.csv can be re-included
+# (git cannot re-include a file inside an ignored directory).
+/notebooks/evaluation/data/**
+!/notebooks/evaluation/data/**/
+!/notebooks/evaluation/data/**/mergers.csv
+!/notebooks/evaluation/data/merger_2026-08-07_2026-10-07/**
 
 # Rebuildable merger-research source caches and large review outputs
 /merger_research/data/mergers/raw/
@@ -19,3 +35,6 @@ outputs/preprocess_inspect/
 /merger_research/data/processed/
 /merger_research/outputs/mergers/sec_2025/
 /merger_research/outputs/mergers/sec_2026/
+extraction/mergers/
+
+capstone-presentation
